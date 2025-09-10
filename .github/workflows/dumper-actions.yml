@@ -23,7 +23,7 @@ jobs:
 
     steps:
 
-      - name: Fetch repository 🦴🐶
+      - name: Fetch Repository 🦴🐶
         run: git clone --depth=1 --branch main --single-branch https://github.com/techdiwas/Dumper.git Dumper
 
       - name: Setup Environment 🔧⚙️
@@ -32,7 +32,7 @@ jobs:
           bash setup.sh
           cd -
 
-      - name: Config git
+      - name: Config Git 🤖⚙️
         if: ${{ inputs.github-push }}
         run: |
           cd Dumper
